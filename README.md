@@ -62,7 +62,6 @@ Open the URL displayed in the terminal after the application starts.
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
 - To report an issue specific to this sample, open a GitHub issue in this repository.
-- For official documentation related to this feature, see https://help.syncfusion.com/chart-sdk/blazor/charts/tool-tip
 
 ## License
 
